@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Éducatif - Ajouter un Article</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:8px;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="#009688"/><polyline points="9 9 15 9 15 15 9 15 9 9" fill="#fff"/></svg>
+      Blog Éducatif
+    </h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="categories.html">Catégories</a></li>
+        <li><a href="add-article.html">Ajouter Article</a></li>
+        <li><a href="about.html">À Propos</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="page-intro">
+        <h2>Ajouter un Nouvel Article</h2>
+        <p>Remplissez le formulaire ci-dessous pour proposer un nouvel article éducatif. Tous les champs marqués d'un astérisque (*) sont obligatoires.</p>
+    </section>
+
+    <section class="add-article-form">
+<form action="#" method="post" class="add-article-form">
+  <fieldset>
+    <legend>Informations</legend>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="title">Titre de l'article *</label>
+        <input type="text" id="title" name="title" required placeholder="Ex: Les Bases des Fractions">
+      </div>
+
+      <div class="form-group">
+        <label for="author">Votre nom *</label>
+        <input type="text" id="author" name="author" required placeholder="Ex: Marie Dupont">
+      </div>
+
+      <div class="form-group">
+        <label for="category">Catégorie *</label>
+        <select id="category" name="category" required>
+          <option value="">Sélectionnez une catégorie</option>
+          <option value="math">Mathématiques</option>
+          <option value="sciences">Sciences</option>
+          <option value="histoire">Histoire</option>
+          <option value="langues">Langues</option>
+          <option value="technologie">Technologie</option>
+          <option value="autre">Autre</option>
+        </select>
+      </div>
+
+
+    <div class="form-group">
+      <label>Niveau de difficulté</label>
+      <div class="radio-group">
+        <label><input type="radio" name="level" value="debutant"> Débutant</label>
+        <label><input type="radio" name="level" value="intermediaire"> Intermédiaire</label>
+        <label><input type="radio" name="level" value="avance"> Avancé</label>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="content">Contenu de l'article *</label>
+      <textarea id="content" name="content" rows="12" required placeholder="Rédigez votre article ici... Utilisez du texte simple ou du markdown léger."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="image-upload">Image d'illustration *</label>
+      <label for="image-upload" class="file-upload-zone">
+        <input type="file" id="image-upload" name="image" accept="image/*" required hidden>
+        <div class="upload-icon">☁️ ➕</div>
+        <p>Cliquez ici ou glissez-déposez une image<br><span class="file-name">Aucun fichier sélectionné</span></p>
+      </label>
+    </div>
+
+    <div class="form-group">
+      <label for="tags">Mots-clés (séparés par des virgules)</label>
+      <input type="text" id="tags" name="tags" placeholder="ex: fractions, mathématiques, éducation">
+    </div>
+
+    <div class="form-group checkbox-group">
+      <label>
+        <input type="checkbox" name="agree" required>
+        J'accepte que mon article soit publié sous licence éducative libre
+      </label>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit">Publier l'article</button>
+    </div>
+  </fieldset>
+</form>
+
+    </section>
+</main>
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h4>Blog Éducatif</h4>
+            <p>Votre source d'apprentissage pour tous les niveaux</p>
+            <p>&copy; 2025 Blog Éducatif. Tous droits réservés.</p>
+        </div>
+        
+        <div class="footer-column">
+            <h4>Liens Rapides</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="categories.html">Catégories</a></li>
+                <li><a href="add-article.html">Ajouter un Article</a></li>
+                <li><a href="about.html">À Propos</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-column">
+            <h4>Contact & Réseaux</h4>
+            <ul>
+                <li><a href="mailto:aminenoomani5@gmail.com"> amin's mail  </a></li>
+                <li><a href="mailto:rayenmakki79@gmail.com"> rayen's mail </a></li>
+                <li><a href="#" target="_blank">Twitter</a></li>
+                <li><a href="https://www.facebook.com/muhamed.amiin.noomani" target="_blank">Facebook</a></li>
+                 <li><a href="https://www.linkedin.com/in/aminnoomani/" target="_blank">LinkedIn</a></li>
+            </ul>
+            </div>
+    </div>
+</footer>
+
+</body>
+</html>
